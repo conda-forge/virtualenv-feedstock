@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: virtualenv
-  version: "21.16.0"
+  version: "21.17.2"
 
 package:
   name: virtualenv
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/virtualenv-${{ version }}.tar.gz
-  sha256: 7a8d8b57159e6db1079a22a0e18fde320ff542a007dabe14737eb9e3d3d232fc
+  sha256: 705728cafe7709f4bf40c59fe5d59d30e7c8defc546ae04a331b8a5222979c6b
 
 build:
   number: 0
