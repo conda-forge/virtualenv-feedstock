@@ -29,6 +29,7 @@ requirements:
     - hatchling >=1.28
     # python-sbom[hatch] extra already accounted for
     - python-sbom >=0.1.2
+    - python-sbom-backend >=0.1
   run:
     - python >=${{ python_min }}
     - distlib >=0.4.3,<1
